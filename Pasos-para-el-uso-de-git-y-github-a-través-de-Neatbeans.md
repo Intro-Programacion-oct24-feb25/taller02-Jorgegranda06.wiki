@@ -13,6 +13,6 @@
 ## 6. Después de este proceso nos vamos a abrir el Neatbeans y creamos el nuevo proyecto y lo ubicamos en la carpeta que creamos previamente
 
 ![image](https://github.com/user-attachments/assets/0ac2e253-3674-499f-9b0d-f5099817a6ae)
-## 7. En el Neatbeans al crear el 
+## 7. En el Neatbeans al crear el proyecto nos ubicamos en la linea 17 del main y ubicamos el codigo 
 
 

@@ -13,6 +13,20 @@
 ## 6. Después de este proceso nos vamos a abrir el Neatbeans y creamos el nuevo proyecto y lo ubicamos en la carpeta que creamos previamente
 
 ![image](https://github.com/user-attachments/assets/0ac2e253-3674-499f-9b0d-f5099817a6ae)
-## 7. En el Neatbeans al crear el proyecto nos ubicamos en la linea 17 del main y ubicamos el codigo 
+## 7. En el Neatbeans al crear el proyecto nos ubicamos en la linea 17 del main y ubicamos el siguiente codigo System.out.println(""); en las comillas ubicamos el mensaje que nosotros deseamos, le damos click derecho y seleccionamos run file
+
+![image](https://github.com/user-attachments/assets/642d33be-4966-4cee-9c8d-702b5ce68c34)
+![image](https://github.com/user-attachments/assets/13f68aaf-99e6-4d13-a45f-5c84dd3355ce)
+## 8. Nos vamos a Git Bush para subir nuestro Neatbeans a nuestro repositorio y colocamos git status para  verificar donde nos encontramos, seguido a eso ubicamos git add . para añadirlo al repositorio, despues ubicamos el código git commit -a -m“ejemplo de uso” en las comillas ubicamos el mensaje que queremos dar y al final ponemos git push para subirlo al repositorio
+
+![image](https://github.com/user-attachments/assets/093a3746-5577-40e9-932d-858fa8a0bb42)
+![image](https://github.com/user-attachments/assets/96643a43-8d73-4819-9e62-b0e43668126a)
+## 9. Una vez hecho estos pasos volvemos recargar la página de nuestro repositorio y revisamos si se subió nuestro proyecto o que este actualizado el repositorio
+
+![image](https://github.com/user-attachments/assets/330eeba8-e7b5-4c93-981f-8ba6aacca041)
+
+
+
+
 
 
